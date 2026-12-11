@@ -1,6 +1,6 @@
 {
-  "name": "Analisador de xadrez",
-  "short_name": "Xadrez",
+  "name": "E4 Check",
+  "short_name": "E4 Check",
   "description": "Tabuleiro de análise com Stockfish: melhor jogada, lances brilhantes e revisão de partidas.",
   "lang": "pt-BR",
   "start_url": "./",
