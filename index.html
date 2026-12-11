@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E4 Check</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#3b2616">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<title>E4 Check</title>
 <meta name="claude:search" content="Tabuleiro de análise de xadrez para celular com o motor Stockfish, numa moldura de madeira, com seta azul para o melhor lance, seta ciano para lances brilhantes e um botão que joga o lance com um toque. Você move as peças tocando nelas, importa partidas em PGN ou FEN, revisa a partida com gráfico de avaliação, precisão de cada lado e lances brilhantes, melhores e excelentes, treina contra o computador em oito níveis e assiste a um bot que caça sacrifícios brilhantes. Parece a revisão de partida do Chess.com e o tabuleiro de análise do Lichess.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&display=swap">
@@ -985,7 +985,6 @@ function pzAfter(ply){if(!P||P.st!=='play'||S.mode!=='puzzle')return;const f=G.f
 function lockScreen(){if(!S.wl||!navigator.wakeLock)return;navigator.wakeLock.request('screen').then(l=>{wlk=l}).catch(()=>{})}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')lockScreen()});
 ['snd','vib','crd','af','ar'].forEach(id=>{$(id).onchange=e=>{S[id]=e.target.checked;if(id==='af'&&!S.af)autoFlip();save();update()}});
-<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
 $('wl').onchange=e=>{S.wl=e.target.checked;save();if(S.wl)lockScreen();else if(wlk){wlk.release().catch(()=>{});wlk=null}};
 $('foco').onchange=e=>{S.foco=e.target.checked;document.body.classList.toggle('foco',S.foco);save()};
 $('ps').onchange=e=>{S.ps=e.target.value;save();document.body.dataset.ps=S.ps;checkPieces()};
@@ -1071,5 +1070,6 @@ setTimeout(()=>{const l=$('lds');l.classList.add('out');setTimeout(()=>l.remove(
  im.src='https://cdn.jsdelivr.net/gh/lichess-org/lila@master/public/piece/merida/wN.svg'})();
 }
 </script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
 </body>
 </html>
