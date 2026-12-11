@@ -1,0 +1,16 @@
+{
+  "name": "Analisador de xadrez",
+  "short_name": "Xadrez",
+  "description": "Tabuleiro de análise com Stockfish: melhor jogada, lances brilhantes e revisão de partidas.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f7f5",
+  "theme_color": "#3b2616",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

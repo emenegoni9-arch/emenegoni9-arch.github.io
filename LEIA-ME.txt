@@ -1,0 +1,11 @@
+Analisador de xadrez - arquivos do aplicativo
+
+Coloque TODOS estes arquivos na raiz de um repositório do GitHub chamado
+SEUUSUARIO.github.io e ative o GitHub Pages. Depois use o pwabuilder.com
+para gerar o APK.
+
+Créditos e licença:
+- Motor Stockfish (stockfish.js), licença GPL. Por isso o código deste
+  aplicativo deve ficar público e livre (escolha a licença GPL-3.0 no GitHub).
+- Regras do xadrez: chess.js (licença BSD).
+- Peças: conjunto cburnett (licença GPL).
